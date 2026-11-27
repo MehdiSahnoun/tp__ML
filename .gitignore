@@ -1,0 +1,7 @@
+# Secrets : ne jamais committer de cle API
+.env
+*.env
+
+# caches Python
+__pycache__/
+*.py[cod]
